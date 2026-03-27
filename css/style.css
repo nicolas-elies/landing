@@ -1,0 +1,54 @@
+@import url("components/container.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/avatar.css");
+
+/* Permet un défilement doux quand on clique sur le bouton */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #ffffff;
+  color: #1b1b1b;
+}
+
+h1, h2, h3 {
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.section-title {
+  text-align: center;
+  padding-top: 100px;
+  margin-bottom: 50px;
+  letter-spacing: 3px;
+  font-size: 32px;
+  color: #000000;
+}
+
+.footer {
+  background: #000000;
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+  margin-top: 120px;
+}
+
+.footer p {
+  margin: 8px 0;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.footer .copyright {
+  font-size: 11px;
+  margin-top: 30px;
+  opacity: 0.4;
+  text-transform: uppercase;
+}
